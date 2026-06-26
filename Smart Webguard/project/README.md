@@ -2,6 +2,8 @@
 
 Advanced AI-powered threat detection system by Team Wise Coders. Real-time malware, phishing, spam, and **misinformation-signal** detection using machine learning + pattern analysis.
 
+Working Link(Deployed): https://cyberphoenix-scouts.netlify.app
+
 ## 🚀 Quick Auto-Setup for VS Code
 
 **One-Command Setup:**
